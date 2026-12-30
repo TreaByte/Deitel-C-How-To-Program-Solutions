@@ -6,4 +6,6 @@ Anyway, all credit goes to the guys who came up with these exercises. There is n
 
 Oh, and also, before I forget, to look at the code just click on main.c for each exercise. Thats rlly the only file u care about, the rest is just there idk.
 
+Also, I started solving from Chapter 2, bec Chapter 1 was just rlly boring.
+
 Mwah
