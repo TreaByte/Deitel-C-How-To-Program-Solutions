@@ -4,4 +4,6 @@ As mentioned in the description, these are my very own solutions to the exercise
 
 Anyway, all credit goes to the guys who came up with these exercises. There is nothing official about this repo whatsoever. Hope u enjoy and find something useful.
 
+Oh, and also, before I forget, to look at the code just click on main.c for each exercise. Thats rlly the only file u care about, the rest is just there idk.
+
 Mwah
